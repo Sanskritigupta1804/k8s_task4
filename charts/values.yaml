@@ -1,0 +1,4 @@
+image:
+  repository: react-frontend
+  tag: tilt-build
+  pullPolicy: IfNotPresent
